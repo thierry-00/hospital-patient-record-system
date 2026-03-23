@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Bank Loan System</title>
+    <script src="dec4.js"></script>
+</head>
+<body>
+
+    <table border="3" width="80%">
+        <tr>
+            <th>BANK LOAN MANAGEMENT SYSTEM</th>
+        </tr>
+        <tr>
+            <td>
+                <form class="form1" action="table.php" method="post">
+                <pre>
+
+EMPLOYEE-NAMES:           <input type="text" name="name" id="nm"><br>
+EMPLOYEE-ADDRESS:         <input type="text" name="address" id="addr"><br>
+MONTHLY-SALARY:           <input type="number" name="salary" id="sal"><br>
+EMPLOYMENT-PERIOD (yrs):  <input type="number" name="period" id="time"><br>
+
+The benefit rate depends on Employment period:
+<ul>
+    <li>>= 10 years → 20%</li>
+    <li>>= 5 and < 10 years → 15%</li>
+    <li>< 5 years → 10%</li>
+</ul>
+
+Interest Amount:          <input type="number" name="interest" id="interest" readonly><br>
+---------------------------------------------------------------------
+<button type="button" onclick="bring()">CALCULATE</button><br>
+
+Amount to be Received:    <input type="number" name="amount" id="sum" readonly><br>
+Monthly Payment:          <input type="number" name="month" id="month" readonly><br>
+
+---------------------------------------------------------------------
+<button type="submit" name="save">SAVE DATA</button>
+<button type="button" onclick="window.location='table.php'">DISPLAY FROM DB</button>
+<button type="reset">CLEAR</button>
+<button type="button" onclick="window.print()">PRINT</button>
+
+                </pre>
+                </form>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
